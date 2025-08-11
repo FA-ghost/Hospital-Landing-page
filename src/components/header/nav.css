@@ -1,0 +1,72 @@
+.nav-bar{
+    background: #FFFCFB;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+    height: 20%;
+    margin-bottom: 10px;
+}
+
+.nav-bar .logo{
+    margin-right: 5%;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.nav-bar .logo .logo-img{
+ width: 25px;
+ height: 25px;
+ border-radius: 10px;
+ background: linear-gradient(to right, #211C6A, #86D293);
+ padding: 5px;
+ color: #F2F2F2;
+ text-align: center;
+}
+
+.nav-bar .logo span{
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 550;
+    background: linear-gradient(to right, #211C6A, #86D293);
+    -webkit-text-fill-color: transparent; 
+    -webkit-background-clip: text; 
+    background-clip: text;
+}
+
+.nav-bar .main-content{
+    display: flex;
+    gap: 25px;
+    padding: 10px;
+}
+
+.nav-bar .sign-out{
+    margin-left: 5%;
+    display: flex;
+    gap: 30px;
+    padding: 10px;
+}
+
+.nav-bar .sign-out .sign-out-content{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+}
+
+.main-content .contents a{
+    padding: 10px;
+    text-decoration: none;
+    color: #DDDDDD;
+    border-radius: 10px;
+}
+
+.main-content .contents a:hover{
+    background-color: #222831;
+    color: #F2F2F2;
+}
+
+.sign-out .sign-out-content span a{
+    text-decoration: none;
+    color: black;
+}

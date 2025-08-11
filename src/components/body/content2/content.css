@@ -1,0 +1,113 @@
+.content2{
+    background: url("../../../assets/doc4.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 5%;
+    margin-top: 3%;
+    width: 50%;
+    
+}
+
+.content2 .content{
+    width: 93%;
+    height: 93%;
+    position: relative;
+    padding: 20px;
+}
+
+.content2 .content-first{
+    color: #F2F2F2;
+    background: #86D293;
+    padding: 15px;
+    width: 30%;
+    border-radius: 50px;
+    position: absolute;
+    top: 30px;
+}
+
+.content-first ul{
+    margin: 0;
+}
+
+.content2 .content-second{
+    background: rgba(255, 242, 224, 0.8);
+    width: 200px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    position: absolute;
+    right: 10px;
+    top: 40px;
+}
+
+.content2 .content-second img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+
+.content2 .content-third{
+    background: rgba(255, 242, 224, 0.8);
+    width: 120px;
+    padding: 8px;
+    text-align: center;
+    border-radius: 15px;
+    position: absolute;
+    bottom: 30px;
+}
+
+.content2 .content-third p span{
+    font-size: 12px;
+}
+
+.content2 .content-fourth{
+    display: flex;
+    gap: 10px;
+    width: 225px;
+    padding: 10px;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 242, 224, 0.8);
+    border-radius: 15px;
+    position: absolute;
+    bottom: 30px;
+    right: 10px;
+}
+.content2 .content-fourth .calendar{
+    background: rgba(12, 53, 158, 0.8);
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+.content2 .content-fourth p{
+    width: 200px;
+}
+
+.content2 .circle1{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(46, 80, 119, 0.5);
+    position: absolute;
+    top: -20px;
+    right: 89%;
+    z-index: 1;
+}
+
+.content2 .circle2{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: rgba(46, 80, 119, 0.5);
+    position: absolute;
+    bottom: -20px;
+    left: 89%;
+    z-index: 1;
+}

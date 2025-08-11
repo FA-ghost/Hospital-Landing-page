@@ -1,0 +1,101 @@
+.content1{
+    width: 50%;
+}
+.content1 .header{
+    width: 96%;
+    font-size: 32px;
+    margin: 0;
+}
+
+.content1 .header span{
+    background: linear-gradient(to right, #211C6A, #86D293);
+    -webkit-text-fill-color: transparent; 
+    -webkit-background-clip: text; 
+    background-clip: text;
+}
+
+.content1 .sub{
+    margin: 0;
+    width: 70%;
+}
+
+.content1 .buttons{
+    display: flex;
+    gap: 20px;
+}
+.content1 .buttons .get-start{
+    color: #F2F2F2;
+    background: #222831;
+    border: none;
+    padding: 10px;
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.content1 .buttons .call{
+    color: #86D293;
+    background: #F2F2F2;
+    border: 2px solid #86D293;
+    padding: 10px;
+    width: 25%;
+    border-radius: 10px;
+}
+
+.client-container{
+    margin-top: 50px;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.content1 .clients{
+    width: 10%;
+    display: flex;
+    position: relative;
+}
+
+.content1 .clients >*{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.content1 .clients img:nth-child(1){
+    position: absolute;
+    
+}
+.content1 .clients img:nth-child(2){
+    position: absolute;
+    left: 20px;
+}
+.content1 .clients img:nth-child(3){
+    position: absolute;
+    left: 40px;
+}
+
+.content1 .clients button{
+    border: none;
+    padding: 2px;
+    position: relative;
+    left: 55px;
+}
+
+.content1 .no-client{
+   color: #F2F2F2;
+}
+
+.content1 .no-client p span{
+   color: #222831;
+   font-weight: bold;
+}
+
+.content1 .partner span{
+    color: #86D293;
+    position: relative;
+    top: 6px;
+    left: 20px;
+}
